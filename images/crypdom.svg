@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 780" width="1460" height="780">
+  <defs>
+    <marker id="arrBlack" viewBox="0 0 10 10" refX="7.8" refY="5" markerWidth="6.8" markerHeight="6.8" orient="auto-start-reverse">
+      <path d="M 0.6 1.1 L 9.2 5 L 0.6 8.9 z" fill="#111111"/>
+    </marker>
+    <marker id="arrGray" viewBox="0 0 10 10" refX="7.8" refY="5" markerWidth="6.6" markerHeight="6.6" orient="auto-start-reverse">
+      <path d="M 0.6 1.2 L 9.0 5 L 0.6 8.8 z" fill="#4B5563"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#9AA5B4" stroke-width="2.0"/>
+    </pattern>
+  </defs>
+
+  <!-- Crisp White Background -->
+  <rect x="0" y="0" width="1460" height="780" fill="#FFFFFF"/>
+
+  <!-- ==================== MONUMENTAL SECTION TITLES + HERO ICONS ==================== -->
+  <g transform="translate(48,9) scale(2.000)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2.5 22,8 12,13.5 2,8" fill="#E6E9EE"/><polyline points="2,13.2 12,18.7 22,13.2"/><polyline points="2,18.2 12,23.2 22,18.2"/></g>
+  <text x="278" y="34" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#111111">Software Stack</text>
+
+  <g transform="translate(624,9) scale(2.083)" fill="none" stroke="#111111" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="5.5" width="13" height="13" rx="2.2" fill="#E6E9EE"/><rect x="9.2" y="9.2" width="5.6" height="5.6" rx="0.9" fill="#111111" stroke="none"/><path d="M8.5 1.8v3.7M12 1.8v3.7M15.5 1.8v3.7M8.5 18.5v3.7M12 18.5v3.7M15.5 18.5v3.7M1.8 8.5h3.7M1.8 12h3.7M1.8 15.5h3.7M18.5 8.5h3.7M18.5 12h3.7M18.5 15.5h3.7"/></g>
+  <text x="1024" y="34" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#111111">RISC-V Hardware Architecture</text>
+
+  <!-- ==================== BOLD OUTER ACADEMIC FRAMES ==================== -->
+  <rect x="18" y="68" width="472" height="694" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="3.6" stroke-dasharray="11,6"/>
+  <rect x="554" y="68" width="888" height="694" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="3.8"/>
+
+  <!-- ========================================================================= -->
+  <!-- LEFT ZONE: SOFTWARE STACK (x = 36..472, w = 436)                          -->
+  <!-- ========================================================================= -->
+
+  <!-- 1A. C Application Composite Object (y = 88..292) -->
+  <rect x="36" y="88" width="436" height="204" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/>
+  <rect x="36" y="88" width="436" height="46" rx="10" fill="#F2F4F7"/>
+  <rect x="36" y="122" width="436" height="12" fill="#F2F4F7"/>
+  <line x1="36" y1="134" x2="472" y2="134" stroke="#111111" stroke-width="2.8"/>
+  <g transform="translate(46,95) scale(1.292)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="#FFFFFF"/><polyline points="14,2 14,8 20,8"/><polyline points="10,12.8 7.2,15.5 10,18.2"/><polyline points="14,12.8 16.8,15.5 14,18.2"/></g>
+  <text x="84" y="111" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="700" fill="#111111">C App · <tspan font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21">session</tspan></text>
+  <rect x="346" y="95" width="114" height="32" rx="6" fill="#FDF0C8" stroke="#111111" stroke-width="2.4"/>
+  <text x="403" y="111" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#111111">OID: <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">o</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.8" font-size="15">1</tspan><tspan dy="-3.8">&#8203;</tspan></text>
+
+  <!-- 3 Large Clean Field Rows -->
+  <rect x="50" y="146" width="224" height="40" rx="6" fill="#DCE8F8" stroke="#111111" stroke-width="2.6"/>
+  <text x="162" y="166" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21.5" font-weight="700" fill="#111111">*peers[4]</text>
+  <rect x="284" y="146" width="174" height="40" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2.6"/>
+  <text x="371" y="166" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111"><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">f</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="4.0" font-size="15.5">1</tspan><tspan dy="-4.0">&#8203;</tspan> (<tspan font-family="Georgia, 'Times New Roman', Times, serif">F</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="4.0" font-size="14">DP</tspan><tspan dy="-4.0">&#8203;</tspan>)</text>
+
+  <rect x="50" y="194" width="224" height="40" rx="6" fill="#DCE8F8" stroke="#111111" stroke-width="2.6"/>
+  <text x="162" y="214" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21.5" font-weight="700" fill="#111111">(*on_recv)()</text>
+  <rect x="284" y="194" width="174" height="40" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2.6"/>
+  <text x="371" y="214" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111"><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">f</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="4.0" font-size="15.5">2</tspan><tspan dy="-4.0">&#8203;</tspan> (<tspan font-family="Georgia, 'Times New Roman', Times, serif">F</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="4.0" font-size="14">CP</tspan><tspan dy="-4.0">&#8203;</tspan>)</text>
+
+  <rect x="50" y="242" width="224" height="40" rx="6" fill="#FFFFFF" stroke="#4B5563" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="162" y="262" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21.5" font-weight="600" fill="#4B5563">rx_buf[64]</text>
+  <rect x="284" y="242" width="174" height="40" rx="6" fill="#FFFFFF" stroke="#4B5563" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="371" y="262" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="600" fill="#4B5563">Plain (∅)</text>
+
+  <!-- Down Arrow 1A -> 1B -->
+  <line x1="254" y1="292" x2="254" y2="330" stroke="#111111" stroke-width="3.6" marker-end="url(#arrBlack)"/>
+  <text x="270" y="312" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="700" fill="#111111">LLVM Pass</text>
+
+  <!-- 1B. LLVM & CrypDom ISA (y = 336..574) -->
+  <rect x="36" y="336" width="436" height="238" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/>
+  <rect x="36" y="336" width="436" height="46" rx="10" fill="#F2F4F7"/>
+  <rect x="36" y="370" width="436" height="12" fill="#F2F4F7"/>
+  <line x1="36" y1="382" x2="472" y2="382" stroke="#111111" stroke-width="2.8"/>
+  <g transform="translate(92,343) scale(1.292)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.6" fill="#FFFFFF"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></g>
+  <text x="132" y="359" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111">LLVM &amp; CrypDom ISA</text>
+
+  <rect x="50" y="394" width="408" height="48" rx="6" fill="#FDF0C8" stroke="#111111" stroke-width="2.6"/>
+  <text x="64" y="418" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#111111">SETOID / RSTOID</text>
+  <text x="444" y="418" text-anchor="end" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#111111">25b OID</text>
+
+  <rect x="50" y="452" width="408" height="48" rx="6" fill="#DCE8F8" stroke="#111111" stroke-width="2.6"/>
+  <text x="64" y="476" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#111111">LF / SF (.C,.D)</text>
+  <text x="444" y="476" text-anchor="end" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#111111">3b FID, r</text>
+
+  <rect x="50" y="510" width="408" height="48" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2.6"/>
+  <text x="64" y="534" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#111111">LD/SD · SWITCHS</text>
+  <text x="444" y="534" text-anchor="end" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#4B5563">Plain/Lib</text>
+
+  <!-- 1C. FreeBSD Kernel (OS) (y = 594..744) — Bold TCB Shield Icon -->
+  <rect x="36" y="594" width="436" height="150" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/>
+  <rect x="36" y="594" width="436" height="46" rx="10" fill="#F2F4F7"/>
+  <rect x="36" y="628" width="436" height="12" fill="#F2F4F7"/>
+  <line x1="36" y1="640" x2="472" y2="640" stroke="#111111" stroke-width="2.8"/>
+  <g transform="translate(48,601) scale(1.292)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.2L4.2 5.6v5.9c0 5.3 3.3 9.0 7.8 10.5 4.5-1.5 7.8-5.2 7.8-10.5V5.6L12 2.2z" fill="#FFFFFF"/><polyline points="8.6,12.2 11.1,14.7 15.8,9.6"/></g>
+  <text x="88" y="617" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111">FreeBSD Kernel (OS)</text>
+
+  <text x="58" y="672" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">• 128-bit Key <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">K</tspan> (Priv.)</text>
+  <text x="58" y="714" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#222222">• <tspan font-family="'SF Mono', Menlo, Consolas, monospace" font-size="20.5" font-weight="700">ShadowReg</tspan> Switch</text>
+
+  <!-- ==================== BOLD INTER-STACK ARROWS (Circled ① & ②) ==================== -->
+  <line x1="490" y1="456" x2="546" y2="456" stroke="#111111" stroke-width="3.8" marker-end="url(#arrBlack)"/>
+  <circle cx="521" cy="416" r="19" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/><text x="521" y="416.5" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#111111">1</text>
+
+  <line x1="490" y1="670" x2="546" y2="670" stroke="#111111" stroke-width="3.8" marker-end="url(#arrBlack)"/>
+  <circle cx="521" cy="630" r="19" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/><text x="521" y="630.5" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#111111">2</text>
+
+  <!-- ========================================================================= -->
+  <!-- RIGHT ZONE: RISC-V HARDWARE ARCHITECTURE (x = 574..1422, w = 848)         -->
+  <!-- ========================================================================= -->
+
+  <!-- TIER A LEFT: Hidden ShadowReg + GPR (x = 574..1058, w = 484, y = 88..250) -->
+  <rect x="574" y="88" width="484" height="162" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/>
+  <g transform="translate(588,96) scale(1.786)"><path d="M3.5 6.5V4.4a3.5 3.5 0 0 1 7 0v2.1" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/><rect x="1.8" y="6.3" width="10.4" height="7.2" rx="1.6" fill="#111111"/><circle cx="7" cy="9.9" r="1.3" fill="#FFFFFF"/></g>
+  <text x="620" y="110" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22.5" font-weight="700" fill="#111111">ShadowReg</text>
+  <g transform="translate(836,97) scale(1.125)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="4.8" rx="1.3" fill="#E6E9EE"/><rect x="2.5" y="9.8" width="19" height="4.8" rx="1.3" fill="#FFFFFF"/><rect x="2.5" y="16.1" width="19" height="4.8" rx="1.3" fill="#FFFFFF"/></g>
+  <text x="870" y="110" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22.5" font-weight="700" fill="#111111">GPR (64-bit)</text>
+
+  <!-- Valid DomPtr (V=1) -->
+  <rect x="588" y="130" width="44" height="50" rx="5" fill="#F3DC9B" stroke="#111111" stroke-width="2.8"/>
+  <text x="610" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#111111">1</text>
+  <rect x="632" y="130" width="166" height="50" rx="5" fill="#FDF0C8" stroke="#111111" stroke-width="2.8"/>
+  <text x="715" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#111111">OID (25b)</text>
+
+  <rect x="810" y="130" width="58" height="50" rx="5" fill="#F2F4F7" stroke="#111111" stroke-width="2.5"/>
+  <text x="839" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#4B5563">0…</text>
+  <rect x="868" y="130" width="176" height="50" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="2.8"/>
+  <text x="956" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#111111">Addr (39b)</text>
+
+  <!-- Ordinary Data (V=0) -->
+  <rect x="588" y="190" width="44" height="44" rx="5" fill="#E6E9EE" stroke="#4B5563" stroke-width="2.2"/>
+  <text x="610" y="212" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#222222">0</text>
+  <rect x="632" y="190" width="166" height="44" rx="5" fill="url(#hatch)" stroke="#4B5563" stroke-width="2.2"/>
+  <text x="715" y="212" text-anchor="middle" dominant-baseline="central" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-style="italic" fill="#222222">invalid</text>
+
+  <rect x="810" y="190" width="234" height="44" rx="5" fill="#FFFFFF" stroke="#4B5563" stroke-width="2.2"/>
+  <text x="927" y="212" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="600" fill="#222222">Ordinary Data</text>
+
+  <!-- TIER A RIGHT: LF/SF Instruction Word (x = 1076..1422, w = 346, y = 88..250) -->
+  <rect x="1076" y="88" width="346" height="162" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/>
+  <g transform="translate(1110,96) scale(1.167)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3.5" width="20" height="17" rx="2.6" fill="#FFFFFF"/><polyline points="6.5,9.2 10.5,12 6.5,14.8"/><line x1="12.5" y1="14.8" x2="17.5" y2="14.8"/></g>
+  <text x="1146" y="110" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22.5" font-weight="700" fill="#111111">LF / SF Inst. (W⊕X)</text>
+
+  <rect x="1090" y="130" width="80" height="50" rx="5" fill="#F2F4F7" stroke="#111111" stroke-width="2.6"/>
+  <text x="1130" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="600" fill="#222222">off</text>
+
+  <rect x="1170" y="130" width="148" height="50" rx="5" fill="#DCE8F8" stroke="#111111" stroke-width="2.8"/>
+  <text x="1244" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#111111">FID (3b)</text>
+
+  <rect x="1318" y="130" width="90" height="50" rx="5" fill="#E6E9EE" stroke="#111111" stroke-width="2.8"/>
+  <text x="1363" y="155" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#111111">r</text>
+
+  <text x="1249" y="212" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#222222">
+    <tspan font-family="'SF Mono', Menlo, Consolas, monospace" fill="#111111">r=1</tspan>: DomPtr · <tspan font-family="'SF Mono', Menlo, Consolas, monospace" fill="#111111">r=0</tspan>: Data
+  </text>
+
+  <!-- 4 DEAD-STRAIGHT VERTICAL BOLD BLACK ARROWS INTO TWEAK BAR -->
+  <line x1="715" y1="250" x2="715" y2="294" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+  <text x="728" y="272" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#111111">OID</text>
+
+  <line x1="956" y1="250" x2="956" y2="294" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+  <text x="969" y="272" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#222222">+ off</text>
+
+  <line x1="1244" y1="250" x2="1244" y2="294" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+  <text x="1230" y="272" text-anchor="end" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#111111">FID</text>
+
+  <line x1="1363" y1="250" x2="1363" y2="294" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+  <text x="1377" y="272" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#111111">r</text>
+
+  <!-- TIER B: COOPERATIVE 128-BIT TWEAK BAR (y = 298..362) -->
+  <text x="612" y="316" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">Tweak</text>
+  <text x="612" y="346" text-anchor="middle" dominant-baseline="central" font-size="29" font-weight="700" fill="#111111"><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">κ</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" dy="4.5" font-size="17.5">r</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+
+  <rect x="656" y="298" width="178" height="64" rx="6" fill="#FDF0C8" stroke="#111111" stroke-width="3.2"/>
+  <text x="745" y="330" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23.5" font-weight="700" fill="#111111">OID (25b)</text>
+
+  <rect x="834" y="298" width="308" height="64" rx="6" fill="#F2F4F7" stroke="#111111" stroke-width="3.2"/>
+  <text x="988" y="330" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23.5" font-weight="700" fill="#111111">Eff. Addr (39b)</text>
+
+  <rect x="1142" y="298" width="172" height="64" rx="6" fill="#DCE8F8" stroke="#111111" stroke-width="3.2"/>
+  <text x="1228" y="330" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23.5" font-weight="700" fill="#111111">FID (3b)</text>
+
+  <rect x="1314" y="298" width="108" height="64" rx="6" fill="#E6E9EE" stroke="#111111" stroke-width="3.2"/>
+  <text x="1368" y="330" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23.5" font-weight="700" fill="#111111">r (1b)</text>
+
+  <!-- ========================================================================= -->
+  <!-- TIER C LEFT: QARMAv2-64 PIPELINE (x = 574..1178, y = 400..744)            -->
+  <!-- ========================================================================= -->
+  <rect x="574" y="400" width="604" height="344" rx="12" fill="#FAFAFB" stroke="#111111" stroke-width="3.2"/>
+  <g transform="translate(586,412) scale(1.250)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="8" height="8" rx="1.5" fill="#DCE8F8"/><rect x="13.5" y="2.5" width="8" height="8" rx="1.5" fill="#FFFFFF"/><rect x="2.5" y="13.5" width="8" height="8" rx="1.5" fill="#FFFFFF"/><rect x="13.5" y="13.5" width="8" height="8" rx="1.5" fill="#DCE8F8"/></g>
+  <text x="624" y="427" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111">QARMAv2-64 Pipeline</text>
+
+  <!-- Tweak κ_r Distribution Bus (x = 894 drops cleanly right of title!) -->
+  <line x1="894" y1="362" x2="894" y2="448" stroke="#111111" stroke-width="3.4"/>
+  <path d="M 700 520 L 700 448 L 1054 448 L 1054 520" fill="none" stroke="#111111" stroke-width="3.4" stroke-linejoin="round" marker-start="url(#arrBlack)" marker-end="url(#arrBlack)"/>
+
+  <!-- Privileged Key K with Bold Key Icon -->
+  <rect x="780" y="463" width="212" height="44" rx="8" fill="#E6E9EE" stroke="#111111" stroke-width="2.8"/>
+  <g transform="translate(793,471) scale(1.750)"><circle cx="5.0" cy="8" r="3.5" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/><path d="M8.5 8H15.2M12.0 8v3.0M14.8 8v2.4" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round"/></g>
+  <text x="832" y="485" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="700" fill="#111111">Key <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">K</tspan> (128b)</text>
+  <path d="M 780 485 L 738 485 L 738 520" fill="none" stroke="#111111" stroke-width="3.0" stroke-linejoin="round" marker-end="url(#arrBlack)"/>
+  <path d="M 992 485 L 1018 485 L 1018 520" fill="none" stroke="#111111" stroke-width="3.0" stroke-linejoin="round" marker-end="url(#arrBlack)"/>
+
+  <!-- PROTECTED DATA ROW (y = 524..598) -->
+  <text x="608" y="561" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#111111">SF</text>
+  <line x1="630" y1="561" x2="652" y2="561" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+
+  <!-- Enc with Bold Closed Padlock 🔒 (x = 656..782, w = 126) -->
+  <rect x="656" y="524" width="126" height="74" rx="10" fill="#DCE8F8" stroke="#111111" stroke-width="3.2"/>
+  <g transform="translate(671,535) scale(1.714)"><path d="M3.5 6.5V4.4a3.5 3.5 0 0 1 7 0v2.1" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/><rect x="1.8" y="6.3" width="10.4" height="7.2" rx="1.6" fill="#111111"/><circle cx="7" cy="9.9" r="1.3" fill="#FFFFFF"/></g>
+  <text x="733" y="548" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="700" fill="#111111">Enc</text>
+  <text x="719" y="579" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#111111"><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">E</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" dy="4.0" font-size="14.5">K</tspan><tspan dy="-4.0" font-family="Georgia, 'Times New Roman', Times, serif">(</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">κ</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" dy="3.8" font-size="13.5">r</tspan><tspan dy="-3.8" font-family="Georgia, 'Times New Roman', Times, serif">,</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">v</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif">)</tspan></text>
+
+  <!-- Enc -> Store Buf -->
+  <line x1="782" y1="561" x2="818" y2="561" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+
+  <!-- Store Buffer -->
+  <rect x="822" y="528" width="128" height="66" rx="8" fill="#E6E9EE" stroke="#111111" stroke-width="3.0"/>
+  <text x="886" y="550" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">Store</text>
+  <text x="886" y="574" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111">Buffer</text>
+
+  <!-- Store Buf -> Dec (fwd) -->
+  <line x1="950" y1="548" x2="984" y2="548" stroke="#111111" stroke-width="3.2" marker-end="url(#arrBlack)"/>
+  <text x="967" y="532" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#4B5563">fwd</text>
+
+  <!-- Dec with Bold Open Padlock 🔓 (x = 988..1114, w = 126) -->
+  <rect x="988" y="524" width="126" height="74" rx="10" fill="#DCE8F8" stroke="#111111" stroke-width="3.2"/>
+  <g transform="translate(1003,535) scale(1.714)"><path d="M3.5 6.5V3.7a3.5 3.5 0 0 1 6.9-0.8" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/><rect x="1.8" y="6.3" width="10.4" height="7.2" rx="1.6" fill="#111111"/><circle cx="7" cy="9.9" r="1.3" fill="#FFFFFF"/></g>
+  <text x="1065" y="548" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="700" fill="#111111">Dec</text>
+  <text x="1051" y="579" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#111111"><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">D</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" dy="4.0" font-size="14.5">K</tspan><tspan dy="-4.0" font-family="Georgia, 'Times New Roman', Times, serif">(</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">κ</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" dy="3.8" font-size="13.5">r</tspan><tspan dy="-3.8" font-family="Georgia, 'Times New Roman', Times, serif">,</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">C</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif">)</tspan></text>
+
+  <!-- Dec -> LF -->
+  <line x1="1114" y1="561" x2="1136" y2="561" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+  <text x="1158" y="561" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#111111">LF</text>
+
+  <!-- PARALLEL DTLB & D-CACHE ROW (y = 630..692) -->
+  <line x1="719" y1="600" x2="719" y2="628" stroke="#111111" stroke-width="2.6" stroke-dasharray="4,3"/>
+  <text x="731" y="614" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#4B5563">‖ parallel</text>
+
+  <text x="605" y="661" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="20.5" font-weight="700" fill="#111111">Addr</text>
+  <line x1="635" y1="661" x2="652" y2="661" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+
+  <!-- DTLB -->
+  <rect x="656" y="630" width="126" height="62" rx="8" fill="#E6E9EE" stroke="#111111" stroke-width="3.0"/>
+  <text x="719" y="661" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111">DTLB</text>
+
+  <line x1="782" y1="661" x2="818" y2="661" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+  <line x1="886" y1="594" x2="886" y2="626" stroke="#111111" stroke-width="3.4" marker-end="url(#arrBlack)"/>
+
+  <!-- D-Cache -->
+  <rect x="822" y="630" width="128" height="62" rx="8" fill="#D5DBE3" stroke="#111111" stroke-width="3.6"/>
+  <text x="886" y="661" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#111111">D-Cache</text>
+
+  <!-- D-Cache -> Dec -->
+  <path d="M 950 648 L 970 648 L 970 578 L 984 578" fill="none" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" marker-end="url(#arrBlack)"/>
+
+  <!-- PLAINTEXT BYPASS ROW (y = 720) -->
+  <text x="592" y="720" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#4B5563">Plain Bypass <tspan font-family="'SF Mono', Menlo, Consolas, monospace" font-size="19.5">(LD/SD)</tspan></text>
+  <path d="M 818 720 L 886 720 L 886 696" fill="none" stroke="#4B5563" stroke-width="3.0" stroke-dasharray="7,4" stroke-linejoin="round" marker-start="url(#arrGray)" marker-end="url(#arrGray)"/>
+
+  <!-- ========================================================================= -->
+  <!-- TIER C RIGHT: TAGLESS MEMORY + BOLD DRAM STICK ICON (x = 1212..1422)      -->
+  <!-- ========================================================================= -->
+  <line x1="956" y1="674" x2="1206" y2="674" stroke="#111111" stroke-width="3.6" marker-start="url(#arrBlack)" marker-end="url(#arrBlack)"/>
+  <rect x="1020" y="656" width="124" height="34" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="2.6"/>
+  <text x="1082" y="673" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#111111">64b Bus</text>
+
+  <rect x="1212" y="400" width="210" height="344" rx="12" fill="#FFFFFF" stroke="#111111" stroke-width="3.2"/>
+  <rect x="1212" y="400" width="210" height="46" rx="12" fill="#F2F4F7"/>
+  <rect x="1212" y="434" width="210" height="12" fill="#F2F4F7"/>
+  <line x1="1212" y1="446" x2="1422" y2="446" stroke="#111111" stroke-width="2.8"/>
+  <g transform="translate(1220,409) scale(1.200,1.273)" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="3" width="27" height="13" rx="1.8" fill="#FFFFFF"/><rect x="4.2" y="6.0" width="4.2" height="7.0" rx="0.6" fill="#111111" stroke="none"/><rect x="10.0" y="6.0" width="4.2" height="7.0" rx="0.6" fill="#111111" stroke="none"/><rect x="15.8" y="6.0" width="4.2" height="7.0" rx="0.6" fill="#111111" stroke="none"/><rect x="21.6" y="6.0" width="4.2" height="7.0" rx="0.6" fill="#111111" stroke="none"/><path d="M5 16v4.2M9.5 16v4.2M14 16v4.2M18.5 16v4.2M23 16v4.2"/></g>
+  <text x="1263" y="423" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#111111">Tagless Mem</text>
+
+  <!-- Domain O1 (y = 458..640) -->
+  <rect x="1224" y="458" width="186" height="182" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.8"/>
+  <rect x="1224" y="458" width="186" height="34" rx="8" fill="#FDF0C8"/>
+  <rect x="1224" y="482" width="186" height="10" fill="#FDF0C8"/>
+  <line x1="1224" y1="492" x2="1410" y2="492" stroke="#111111" stroke-width="2.4"/>
+  <text x="1317" y="475" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#111111">Domain <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">O</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.8" font-size="14.5">1</tspan><tspan dy="-3.8">&#8203;</tspan> (<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">o</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.8" font-size="14.5">1</tspan><tspan dy="-3.8">&#8203;</tspan>)</text>
+
+  <rect x="1234" y="500" width="166" height="39" rx="5" fill="#EEF4FC" stroke="#111111" stroke-width="2.5"/>
+  <g transform="translate(1241,508) scale(1.500)"><path d="M3.5 6.5V4.4a3.5 3.5 0 0 1 7 0v2.1" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/><rect x="1.8" y="6.3" width="10.4" height="7.2" rx="1.6" fill="#111111"/><circle cx="7" cy="9.9" r="1.3" fill="#FFFFFF"/></g>
+  <text x="1269" y="519.5" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="18.5" font-weight="700" fill="#111111">peers <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-weight="600">(<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">f</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.2" font-size="13.5">1</tspan><tspan dy="-3.2">&#8203;</tspan>)</tspan></text>
+
+  <rect x="1234" y="546" width="166" height="39" rx="5" fill="#EEF4FC" stroke="#111111" stroke-width="2.5"/>
+  <g transform="translate(1241,554) scale(1.500)"><path d="M3.5 6.5V4.4a3.5 3.5 0 0 1 7 0v2.1" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/><rect x="1.8" y="6.3" width="10.4" height="7.2" rx="1.6" fill="#111111"/><circle cx="7" cy="9.9" r="1.3" fill="#FFFFFF"/></g>
+  <text x="1269" y="565.5" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#111111">on_recv<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-weight="600">(<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">f</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.2" font-size="13">2</tspan><tspan dy="-3.2">&#8203;</tspan>)</tspan></text>
+
+  <rect x="1234" y="592" width="166" height="39" rx="5" fill="#FFFFFF" stroke="#4B5563" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <text x="1317" y="611.5" text-anchor="middle" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="18.5" font-weight="600" fill="#4B5563">rx_buf (Plain)</text>
+
+  <!-- Domain O2 (y = 650..734) -->
+  <rect x="1224" y="650" width="186" height="84" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.8"/>
+  <rect x="1224" y="650" width="186" height="34" rx="8" fill="#FDF0C8"/>
+  <rect x="1224" y="674" width="186" height="10" fill="#FDF0C8"/>
+  <line x1="1224" y1="684" x2="1410" y2="684" stroke="#111111" stroke-width="2.4"/>
+  <text x="1317" y="667" text-anchor="middle" dominant-baseline="central" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#111111">Domain <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">O</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.8" font-size="14.5">2</tspan><tspan dy="-3.8">&#8203;</tspan> (<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">o</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.8" font-size="14.5">2</tspan><tspan dy="-3.8">&#8203;</tspan>)</text>
+
+  <rect x="1234" y="692" width="166" height="34" rx="5" fill="#EEF4FC" stroke="#111111" stroke-width="2.5"/>
+  <g transform="translate(1241,698) scale(1.500)"><path d="M3.5 6.5V4.4a3.5 3.5 0 0 1 7 0v2.1" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/><rect x="1.8" y="6.3" width="10.4" height="7.2" rx="1.6" fill="#111111"/><circle cx="7" cy="9.9" r="1.3" fill="#FFFFFF"/></g>
+  <text x="1269" y="709" dominant-baseline="central" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="17.5" font-weight="700" fill="#111111">fields<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-weight="600">(<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">o</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" dy="3.0" font-size="12.5">2</tspan><tspan dy="-3.0">&#8203;</tspan>,<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic">f</tspan><tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" dy="3.0" font-size="12.5">k</tspan><tspan dy="-3.0">&#8203;</tspan>)</tspan></text>
+</svg>

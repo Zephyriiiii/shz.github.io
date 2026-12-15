@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "label": "HF downloads",
+  "message": "15,669",
+  "color": "blue",
+  "namedLogo": "huggingface",
+  "cacheSeconds": 300
+}
